@@ -1,0 +1,6 @@
+Dag run in success state
+{'2': 'Staging', '1': 'Production'}
+Checks passed
+{'2': 'Production', '1': 'Archived'}
+Checks passed
+{"psi": 0.0, "threshold": 0.2, "batch": "890758fab8edb1643d2a99d0963bca52aa2c9c69adae7ed16e68c427d196129c", "retrain": false}

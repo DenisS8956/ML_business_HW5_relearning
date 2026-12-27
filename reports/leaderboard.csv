@@ -1,0 +1,6 @@
+,Model,Accuracy,AUC,Recall,Prec.,F1,Kappa,MCC,TT (Sec)
+knn,K Neighbors Classifier,0.9944,0.9995,1.0,0.9884,0.9941,0.9888,0.989,0.034
+et,Extra Trees Classifier,0.9805,0.9992,0.9789,0.9794,0.979,0.9607,0.9609,0.128
+rf,Random Forest Classifier,0.9721,0.9966,0.9849,0.9569,0.9706,0.9441,0.9447,0.19
+lr,Logistic Regression,0.9164,0.9711,0.8979,0.9203,0.9087,0.8316,0.8322,0.058
+dt,Decision Tree Classifier,0.8898,0.8886,0.871,0.8907,0.88,0.7782,0.7794,0.034
